@@ -1,8 +1,4 @@
-- [H]:
-
-- - Hosting the bot
+- [H]: Hosting the bot
 
 
-- [U]:
-
-- - Using the bot
+- [U]: Using the bot
