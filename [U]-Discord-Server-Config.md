@@ -11,3 +11,10 @@
 |TicketDiscordChannelId | long | 0 | Set the channel where the bot should submitt tickets |---|---|
 |CommandChannelId | long | 0 | Restrict commands from users to a specific channel |---|---|
 |MutedRoleId | long | 0 | Set the muted role id |---|---|
+
+# Using the config
+|Command |Description |
+|---|---|
+|!config list |Lists all config Keys |
+|!config set <‎key‎> <‎value‎> |Sets a specific key (key is case-sensitive) |
+|!config get <‎key‎> |Displays the current value for that key (key is case-sensitive)|
