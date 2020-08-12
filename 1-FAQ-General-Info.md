@@ -1,5 +1,10 @@
-Placeholder page
----
+### Discord User ID vs. Discord mention
++ There are 2 types of data type, relating to user info: userID and username with discrimination (nametag).
+    - userID: A string of 18 numbers (e.g `735353797970493441` is the userID of Skybot)
+    - Nametag: `@mention` in Discord chat (e.g `@Skybot#0001`) 
+***
+### How to get a discord id?
+1. Go to `User Setting` -> `Appearance`.
+2. Scroll down to `Advanced` section and turn on the `Developer Mode` option, then restart Discord.
+3. Now you can get an user's ID simply by right-clicking their avatar or name, and choose `Copy ID`
 
- - What is a discord id vs what is a discord mention (username+discriminator)
- - How to get a discord id
