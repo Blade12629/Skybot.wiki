@@ -6,5 +6,6 @@
 ### How to get a discord id?
 1. Go to `User Setting` -> `Appearance`.
 2. Scroll down to `Advanced` section and turn on the `Developer Mode` option, then restart Discord.
-3. Now you can get an user's ID simply by right-clicking their avatar or name, and choose `Copy ID`
+3. Now you can get an user's ID simply by right-clicking their avatar or name, and choose `Copy ID` 
+    - This can also be applied to the IDs of: server, messages, role and more.
 
