@@ -1,6 +1,6 @@
 ### Discord User ID vs. Discord mention
 + There are 2 types of data type, relating to user info: userID and username with discrimination (nametag).
-    - userID: A string of 18 numbers (e.g `735353797970493441` is the userID of Skybot)
+    - userID: A (unsigned) long number (0 - 18.446.744.073.709.551.615) (e.g `735353797970493441` is the userID of Skybot)
     - Nametag: `@mention` in Discord chat (e.g `@Skybot#0001`) 
 ***
 ### How to get a discord id?
