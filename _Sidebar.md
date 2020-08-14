@@ -4,4 +4,4 @@
 - [U]: Using the bot
 
 
-- [NIP]: Not Implemented Yet
+- [NIY]: Not Implemented Yet/To be done
