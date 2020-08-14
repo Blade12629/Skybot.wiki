@@ -4,4 +4,4 @@
 - [U]: Using the bot
 
 
-- [NIY]: Not Implemented Yet/To be done
+- [NIY]: Not Implemented Yet/Wiki page to be done
