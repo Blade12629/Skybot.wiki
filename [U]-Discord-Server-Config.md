@@ -11,7 +11,7 @@
 |TicketDiscordChannelId | long | 0 | Set the channel where the bot should submitt tickets |---|---|
 |CommandChannelId | long | 0 | Restrict commands from users to a specific channel |---|---|
 |MutedRoleId | long | 0 | Set the muted role id |---|---|
-|Prefix | char | null | Set the command prefix |---|---|
+|Prefix | char | ! | Set the command prefix |---|---|
 
 # Using the config
 |Command |Description |
