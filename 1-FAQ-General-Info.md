@@ -8,4 +8,10 @@
 2. Scroll down to `Advanced` section and turn on the `Developer Mode` option, then restart Discord.
 3. Now you can get an user's ID simply by right-clicking their avatar or name, and choose `Copy ID` 
     - This can also be applied to the IDs of: server, messages, role and more.
-
+***
+### Command Types
+|Type |Description |
+|---|---|
+|None |Works in private + public chat |
+|Public |Works only in public chat |
+|Private |Works only in private chat |
