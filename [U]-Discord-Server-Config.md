@@ -1,5 +1,5 @@
 | Key  | Type  | Default  | Description  | Example | ReadOnly |
-|---|---|---|---|---|---|
+|---|:---:|:---:|---|:---:|:---:|
 |ID | long | 0 | Id of db row  |---|true|
 |GuildId   | long  | 0  | Id of discord server  |---|true|
 |AnalyzeChannelId | long | 0 | Channel which should by used for match analysis |---|---|
