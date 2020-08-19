@@ -23,4 +23,4 @@ In order to ignore warmup maps, you can either set specific map ids for warmup o
 - !warmup add <beatmapid> [beatmapid] [etc.]
 
 # Setup
-to set the match analyser up, simply set the AnalyzeChannelId in the config
+To set the match analyser up, simply set the AnalyzeChannelId in the config
