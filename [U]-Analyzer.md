@@ -1,5 +1,3 @@
-Placeholder for more info
-
 # Pattern for match analyzer
 
 Stage - <‎stage name‎>  
