@@ -1,3 +1,5 @@
+The analyzer will ignore any head 2 head matches
+
 # Pattern for match analyzer
 
 Stage - <‎stage name‎>  
@@ -19,3 +21,6 @@ In order to ignore warmup maps, you can either set specific map ids for warmup o
 
 - !config set AnalyzeWarmupMatches <count>
 - !warmup add <beatmapid> [beatmapid] [etc.]
+
+# Setup
+to set the match analyser up, simply set the AnalyzeChannelId in the config
