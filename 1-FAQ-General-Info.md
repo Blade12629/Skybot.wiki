@@ -1,3 +1,7 @@
+### Bot Status
++ Online: Available
++ DND: Doing maintenance, still available but bot might not answer etc.
+***
 ### Discord User ID vs. Discord mention
 + There are 2 types of data type, relating to user info: userID and username with discrimination (nametag).
     - userID: A (unsigned) long number (0 - 18.446.744.073.709.551.615) (e.g `735353797970493441` is the userID of Skybot)
