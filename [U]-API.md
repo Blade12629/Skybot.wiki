@@ -1,0 +1,33 @@
+# Getting an API key
++ To get an api key simply use the following command on your discord server and you will receive one via private chat (this works only for the host role currently)
++ All endpoints require you to use an API key, you can either include the key in the querystring or in the header, in both cases it's name is: apikey
+***
+# Endpoints
++ /verification/getuser
+  - id: ulong/long (discord: ulong, osu: long, default: ulong)
+  - type: string (discordid/osuid, default: discordId)
+
++ /verification/listusers
+  - [optional] start long (default: 0)
+  - [optional] limit int (max 100, default: 100)
+
++ Example Output:
+```json
+[
+  {
+    "Id": 0,
+    "DiscordUserId": 1234,
+    "OsuUserId": 1234
+  },
+  {
+    "Id": 1,
+    "DiscordUserId": 5678,
+    "OsuUserId": 5678
+  },
+  {
+    "Id": 2,
+    "DiscordUserId": 9000,
+    "OsuUserId": 9000
+  }
+]
+```
