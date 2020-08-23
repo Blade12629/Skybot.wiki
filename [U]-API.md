@@ -9,12 +9,12 @@
 ***
 # Endpoints
 + /verification/getuser
-  - id: ulong/long (discord: ulong, osu: long, default: ulong)
-  - type: string (discordid/osuid, default: discordId)
+  - <‎id: ulong/long (discord: ulong, osu: long, default: ulong)‎>
+  - <‎type: string (discordid/osuid, default: discordId)‎>
 
 + /verification/listusers
-  - [optional] start long (default: 0)
-  - [optional] limit int (max 100, default: 100)
+  - [start long (default: 0)]
+  - [limit int (max 100, default: 100)]
 
 + Example Output:
 ```json
