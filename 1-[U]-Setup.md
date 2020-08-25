@@ -1,4 +1,4 @@
-Placeholder page, text template
+NOTE: Wiki is WIP, if you have any questions contact us on discord!
 ---
 ### Inviting the bot
 - To invite the bot simply use this link: https://discord.com/oauth2/authorize?client_id=735353797970493441&scope=bot&permissions=8
