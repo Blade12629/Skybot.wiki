@@ -3,9 +3,9 @@ The embed system is pretty simple, you have 2 options to post embeds:
 - Embeds via a message
 ***
 ### Embed Commands:
-- !embed create <channel> <urlToEmbedJson>
-- !embed webhook <channel> <urlToEmbedJson> <username> [avatarUrl]
-- !embed edit <messageLink> <urlToEmbedJson>
+- !embed create <‎channel‎> <‎urlToEmbedJson‎>
+- !embed webhook <‎channel‎> <‎urlToEmbedJson‎> <‎username‎> [avatarUrl]
+- !embed edit <‎messageLink‎> <‎urlToEmbedJson‎>
 ***
 ### Creating an embed:
 - To create an embed you should use the following website: https://leovoel.github.io/embed-visualizer/
