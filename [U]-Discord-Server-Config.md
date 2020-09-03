@@ -13,7 +13,8 @@
 |MutedRoleId | long | 0 | Set the muted role id |---|---|
 |Prefix | char | ! | Set the command prefix |---|---|
 |Debug | bool | false | Set if debug mode should be enabled (more details on unhandled command errors) |true/false |---|
-|DebugChannel | long | 0 | Id of the debug channel (requires Debug to be enabled) (displays debug logs)|---|---|
+|DebugChannel | long | 0 | Id of the debug channel (requires Debug enabled for command errors, but works Debug disabled for the banned message) (displays debug logs)|---|---|
+|BlacklistRoleId | long | 0 | Id of the blacklist role |---|---|
 
 # Using the config
 |Command |Description |
