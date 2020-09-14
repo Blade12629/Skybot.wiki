@@ -8,11 +8,12 @@
 
 ***
 # Endpoints
-+ /verification/getuser
+### /verification
++ /getuser
   - <‎id: ulong/long (discord: ulong, osu: long, default: ulong)‎>
   - <‎type: string (discordid/osuid, default: discordId)‎>
 
-+ /verification/listusers
++ /listusers
   - [start long (default: 0)]
   - [limit int (max 100, default: 100)]
 
@@ -36,3 +37,20 @@
   }
 ]
 ```
+### /globalstats
++  /getprofile
+  + <‎id: int (osuId)‎>
+  - This endpoint returns binary data:
+
+| Type | Length | Description |
+|---|:---:|---|
+| int | 4 | Size of username string |
+| string | x | Username |
+| long | 8 | Osu Id |
+| double | 8 | BWS Rank |
+| int | 4 | Tournament Wins |
+| int | 4 | Size of last placement string |
+| string | x | Last Placement |
+| int | 4 | Tournaments Played |
+| int | 4 | BadgeCount |
+| long | 8 | Last Updated (Saved as ticks, refer to this page for more info: [System.DateTime.Ticks](https://docs.microsoft.com/en-us/dotnet/api/system.datetime.ticks?view=netcore-3.1) |
