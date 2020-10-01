@@ -11,7 +11,7 @@ Some
 text  
 above it  
 Stage - Grand-Final  
-MP link: <‎https://osu.ppy.sh/community/matches/1234567‎>
+MP link: <‎https://osu.ppy.sh/community/matches/1234567‎>  
 Some text  
 below  
 it  
