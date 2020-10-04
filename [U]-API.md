@@ -7,7 +7,7 @@
 + Currently there is no rate limit implemented but this is something I will later probably implement (don't worry though, i will allow high limits)
 
 ***
-# Endpoints
+# Endpoints (baseurl/api, example: http://www.google.com/api)
 ### Verification: /verification
 + /getuser/single/{type}/{id}
   * [Required] type: which id type to use (discordid or osuid)
