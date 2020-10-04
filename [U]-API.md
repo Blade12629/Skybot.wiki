@@ -98,3 +98,11 @@
 | int | TournamentsPlayed |
 | int | BadgeCount |
 | DateTime | LastUpdated | Example: 5/1/2008 6:32:06 PM |
+
+
+### Default API response otherwise:
+
+| Type |Key |Description |
+|---|---|---|
+| string | Code | HTTPStatusCode, example: 400 - BadRequest
+| string | Message |
