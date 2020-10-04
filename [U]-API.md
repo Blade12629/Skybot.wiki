@@ -8,49 +8,93 @@
 
 ***
 # Endpoints
-### /verification
-+ /getuser
-  - <‎id: ulong/long (discord: ulong, osu: long, default: ulong)‎>
-  - <‎type: string (discordid/osuid, default: discordId)‎>
+### Verification: /verification
++ /getuser/single/{type}/{id}
+  * [Required] type: which id type to use (discordid or osuid)
+  * [Required] id: id of the user  
++ /getuser/list/{limit}/{start}
+  * [Optional] limit: how many users to get (default: 100, max: 100)
+  * [Optional] start: at which index to start (default: 0)  
 
-+ /listusers
-  - [start long (default: 0)]
-  - [limit int (max 100, default: 100)]
++ Returns:
 
-+ Example Output:
-```json
-[
-  {
-    "Id": 0,
-    "DiscordUserId": 1234,
-    "OsuUserId": 1234
-  },
-  {
-    "Id": 1,
-    "DiscordUserId": 5678,
-    "OsuUserId": 5678
-  },
-  {
-    "Id": 2,
-    "DiscordUserId": 9000,
-    "OsuUserId": 9000
-  }
-]
-```
-### /globalstats
-+  /getprofile
-  + <‎id: int (osuId)‎>
-  - This endpoint returns binary data:
+| Type | Key | Description |
+|---|---|---|
+| long | Id | Id of db entry |
+| long | DiscordUserId | Discord id of user |
+| long | OsuUserId | osu! id of user |
 
-| Type | Length | Description |
-|---|:---:|---|
-| int | 4 | Size of username string |
-| string | x | Username |
-| long | 8 | Osu Id |
-| double | 8 | BWS Rank |
-| int | 4 | Tournament Wins |
-| int | 4 | Size of last placement string |
-| string | x | Last Placement |
-| int | 4 | Tournaments Played |
-| int | 4 | BadgeCount |
-| long | 8 | Last Updated (Saved as ticks, refer to this page for more info: [System.DateTime.Ticks](https://docs.microsoft.com/en-us/dotnet/api/system.datetime.ticks?view=netcore-3.1) |
+
+### Session Stats: /session
++ User Profile
+  * /getprofile/{discordGuildId}/{osuUserId}
+    * [Required] discordGuildId: Discord Server Id
+    * [Required] osuUserId: Osu id of user
+
++ Team Profile
+  * /getteamprofile/{discordGuildId}/{teamName}
+    * [Required] discordGuildId: Discord Server Id
+    * [Required] teamName: Team name
+
++ Raw Result
+  * /getresultraw/{discordGuildId}/{matchId}
+    * [Required] discordGuildId: Discord Server Id
+    * [Required] matchId: Osu id of match
+
+  * 
+
++ User Profile Returns:
+
+| Type |Key |Description |
+|---|---|---|
+| long | OsuUserId |
+| string | Username |
+| string | Teamname |
+| double | AverageAccuracy |
+| double | AverageScore |
+| double | AverageMisses |
+| double | AverageCombo |
+| double | AveragePerformance | GPS, Calculated by custom formula |
+| double | OverallRating | OR, Calculated by custom formula |
+| int | MatchMvps | Calculated by custom formula |
+| DateTime | LastUpdated | Example: 5/1/2008 6:32:06 PM |
+
++ Team Profile Returns:
+
+| Type |Key |Description |
+|---|---|---|
+| string | TeamName |
+| string | MVPName | Calculated by custom formula |
+| int | TotalMatchMVPs | Calculated by custom formula |
+| double | OverallRating | OR, Calculated by custom formula |
+| double | AverageGeneralPerformanceScore | GPS, Calculated by custom formula |
+| double | AverageAccuracy |
+| double | AverageScore |
+| double | AverageMisses |
+| double | AverageCombo |
+| double | TeamRating | Calculated by custom formula |
+| DateTime | LastUpdated | Example: 5/1/2008 6:32:06 PM |
+
++ Raw Result Returns:
+  * documentation for endpoint data TBD
+
+| Type |Key |Description |
+|---|---|---|
+
+### Global Stats: /globalstats
++ User Profile
+  * /getprofile/{osuId}
+    * [Required] osuId: osu id of user
+
++ Returns:
+
+| Type |Key |Description |
+|---|---|---|
+| string | Username |
+| long | OsuId |
+| double | BWSRank |
+| int | TournamentWins |
+| string | LastPlacement |
+| int | TournamentsPlayed |
+| int | BadgeCount |
+| DateTime | LastUpdated | Example: 5/1/2008 6:32:06 PM |
