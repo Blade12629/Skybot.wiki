@@ -41,8 +41,6 @@
     * [Required] discordGuildId: Discord Server Id
     * [Required] matchId: Osu id of match
 
-  * 
-
 + User Profile Returns:
 
 | Type |Key |Description |
@@ -75,11 +73,70 @@
 | double | TeamRating | Calculated by custom formula |
 | DateTime | LastUpdated | Example: 5/1/2008 6:32:06 PM |
 
+***
+
 + Raw Result Returns:
-  * documentation for endpoint data TBD
 
 | Type |Key |Description |
 |---|---|---|
+| long | DiscordGuildId |
+| long | MatchId |
+| string | MatchName |
+| string | WinningTeam |
+| string | LosingTeam |
+| DateTime | TimeStamp | Example: 5/1/2008 6:32:06 PM |
+| Array | Beatmaps | Beatmaps array |
+| Array | Teams | Teams array |
+
+* Beatmaps Array:
+
+| Type | key | Description |
+|---|---|---|
+| long | BeatmapId |
+| string | Author |
+| string | Title |
+| string | Difficulty |
+| double | DifficultyRating |
+
+* Team Array:
+
+| Type | key | Description |
+|---|---|---|
+| string | Name | Team Name |
+| array | Players | Players array |
+
+* Players Array:
+
+| Type | key | Description |
+|---|---|---|
+| long | OsuUserId |
+| string | OsuUsername |
+| string | Team | Team Name |
+| array | Scores | Scores array |
+
+* Score Array:
+
+| Type | key | Description |
+|---|---|---|
+| long | BeatmapId |
+| bool | TeamVs |
+| int | PlayOrder |
+| double | GeneralPerformanceScore | GPS, Calculated by custom formula |
+| bool | HighestGeneralPerformanceScore | True when this is the highest score of the map |
+| float | Accuracy |
+| long | Score |
+| int | MaxCombo |
+| int | Perfect |
+| DateTime | PlayedAt | Example: 5/1/2008 6:32:06 PM |
+| int | Pass |
+| int | Count50 |
+| int | Count100 |
+| int | Count300 |
+| int | CountGeki |
+| int | CountKatu |
+| int | CountMiss |
+
+***
 
 ### Global Stats: /globalstats
 + User Profile
