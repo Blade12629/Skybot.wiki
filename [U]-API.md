@@ -6,6 +6,9 @@
 
 + Currently there is no rate limit implemented but this is something I will later probably implement (don't worry though, i will allow high limits)
 
++ [Required] Endpoint parameters are given through the path (example: api/verification/getuser/single/discordId/12345)
++ [Optional] Endpoint parameters are given through the query string (example: api/verification/getuser/list?limit=100)
+
 ***
 # Endpoints (baseurl/api, example: http://www.google.com/api)
 ### Verification: /verification
