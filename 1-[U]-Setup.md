@@ -7,7 +7,6 @@ NOTE: Wiki is WIP, if you have any questions contact us on discord!
 1. To setup the bot you will need to simply modify the config, see: https://github.com/Blade12629/Skybot/wiki/%5BU%5D-Discord-Server-Config
 2. Once you set your config you should setup the permissions, to do this, see: https://github.com/Blade12629/Skybot/wiki/%5BU%5D-Permission-System
 - That is basically all you need to do, now the bot is setup, for commands just use !help (! is the default prefix, you can change this in the config)
-***
 ---
 
 The bot website can be found at http://windows.dra-gon.wtf:40005/, this website is used to manage parts of the bot
